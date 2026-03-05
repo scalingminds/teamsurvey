@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leadership Team Questionnaire | Scaling Minds</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f3ef;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: #ffffff;
+            padding: 36px 30px 28px;
+            border-radius: 12px 12px 0 0;
+            text-align: center;
+            border-bottom: 3px solid #1B4332;
+        }
+
+        .header img {
+            height: 36px;
+            width: auto;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            color: #1B4332;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .header h2 {
+            color: #888;
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        .form-body {
+            background: #fff;
+            padding: 40px 30px;
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        }
+
+        .intro {
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #e8e4dd;
+        }
+
+        .intro p {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 12px;
+        }
+
+        .section-label {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1B4332;
+            margin-top: 32px;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #B8860B;
+        }
+
+        .question-group {
+            margin-bottom: 24px;
+        }
+
+        .question-group label {
+            display: block;
+            font-size: 15px;
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .question-group textarea {
+            width: 100%;
+            min-height: 100px;
+            padding: 12px 14px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14px;
+            color: #333;
+            resize: vertical;
+            transition: border-color 0.2s;
+        }
+
+        .question-group textarea:focus {
+            outline: none;
+            border-color: #1B4332;
+            box-shadow: 0 0 0 3px rgba(27,67,50,0.06);
+        }
+
+        .question-group input[type="text"],
+        .question-group input[type="email"] {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14px;
+            color: #333;
+            transition: border-color 0.2s;
+        }
+
+        .question-group input[type="text"]:focus,
+        .question-group input[type="email"]:focus {
+            outline: none;
+            border-color: #1B4332;
+            box-shadow: 0 0 0 3px rgba(27,67,50,0.06);
+        }
+
+        .hint {
+            font-size: 13px;
+            color: #888;
+            margin-top: 4px;
+        }
+
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background: #1B4332;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 32px;
+            transition: background 0.2s;
+        }
+
+        .submit-btn:hover {
+            background: #0d2218;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #999;
+        }
+
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 60px 30px;
+        }
+
+        .success-message h2 {
+            color: #1B4332;
+            margin-bottom: 12px;
+        }
+
+        .success-message p {
+            color: #555;
+            font-size: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 10px; }
+            .header { padding: 30px 20px; }
+            .form-body { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div style="font-family: Georgia, serif; font-size: 28px; font-weight: bold; color: #1B4332; margin-bottom: 8px;">
+                SCALING MINDS
+            </div>
+            <div style="font-size: 12px; color: #B8860B; letter-spacing: 2px; margin-bottom: 20px;">
+                EXECUTIVE COACHING
+            </div>
+            <h1>Leadership Team</h1>
+            <h2>Pre-Engagement Questionnaire</h2>
+        </div>
+
+        <div class="form-body">
+            <div class="intro">
+                <p>Thank you for taking the time to complete this. Your answers will help me understand how the team operates and where we can focus our work together.</p>
+                <p>There are no right or wrong answers. Be honest. The more direct you are, the more useful this will be.</p>
+                <p>Your individual responses are confidential. I may share general themes with the team but never attribute specific answers to specific people.</p>
+            </div>
+
+            <form id="questionnaireForm" action="https://formspree.io/f/mdawnpwa" method="POST">
+
+                <input type="hidden" name="_subject" value="Leadership Team Questionnaire Submission">
+
+                <div class="question-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="question-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="question-group">
+                    <label for="q1">How would you describe this executive team right now?</label>
+                    <textarea id="q1" name="team_description" required></textarea>
+                </div>
+
+                <div class="question-group">
+                    <label for="q2">When the four of you disagree on something important, what typically happens?</label>
+                    <textarea id="q2" name="disagreement_pattern" required></textarea>
+                </div>
+
+                <div class="question-group">
+                    <label for="q3">What's one thing you see happening on this team that nobody's talking about?</label>
+                    <textarea id="q3" name="elephant_in_room" required></textarea>
+                </div>
+
+                <div class="question-group">
+                    <label for="q4">If you had to describe the trust level between the four of you right now, what would you say?</label>
+                    <textarea id="q4" name="trust_level" required></textarea>
+                </div>
+
+                <div class="question-group">
+                    <label for="q5">Who on this team do you go to when you need real help? Why them? And is there anyone you avoid?</label>
+                    <textarea id="q5" name="relationships" required></textarea>
+                </div>
+
+                <div class="question-group">
+                    <label for="q6">What's the cost of things staying exactly as they are right now?</label>
+                    <textarea id="q6" name="cost_of_status_quo" required></textarea>
+                </div>
+
+                <div class="question-group">
+                    <label for="q7">What would this team look like at its best?</label>
+                    <textarea id="q7" name="team_at_best" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+
+            <div class="success-message" id="successMessage">
+                <h2>Thank you.</h2>
+                <p>Your responses have been submitted. I appreciate your honesty and look forward to our conversation.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            © Scaling Minds | Confidential
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('questionnaireForm');
+        const successMessage = document.getElementById('successMessage');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form),
+                headers: { 'Accept': 'application/json' }
+            }).then(response => {
+                if (response.ok) {
+                    form.style.display = 'none';
+                    document.querySelector('.intro').style.display = 'none';
+                    successMessage.style.display = 'block';
+                }
+            }).catch(error => {
+                alert('Something went wrong. Please try again.');
+            });
+        });
+    </script>
+</body>
+</html>
